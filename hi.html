@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8">
+  <title>rahsoa927web</title>
+  <link rel="icon" type="image/png" href="rahsoa logo.png">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    /* Reset & global style */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #f4f4f4, #e0e0e0);
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* Header */
+    header {
+      background-image: url('banner.png');
+      height: 220px;
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 2.8em;
+      font-weight: 600;
+      text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+      letter-spacing: 2px;
+      animation: fadeInDown 1.2s ease;
+    }
+
+    /* Navigation */
+    nav {
+      background: #222;
+      padding: 12px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    nav a {
+      color: white;
+      margin: 0 18px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: color 0.3s, border-bottom 0.3s;
+      padding-bottom: 4px;
+    }
+    nav a:hover {
+      color: #00aaff;
+      border-bottom: 2px solid #00aaff;
+    }
+
+    /* Sections */
+    section {
+      text-align: center;
+      padding: 40px 20px;
+      animation: fadeIn 1.5s ease;
+    }
+    section h1 {
+      color: #0066cc;
+      margin-bottom: 15px;
+      font-size: 2rem;
+    }
+    section h2 {
+      color: #555;
+      margin-bottom: 10px;
+    }
+    section img {
+      margin-top: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+      transition: transform 0.3s;
+    }
+    section img:hover {
+      transform: scale(1.05);
+    }
+
+    /* Video gallery */
+    .video-gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 25px;
+      padding: 20px;
+    }
+    .video-gallery video {
+      width: 320px;
+      border-radius: 12px;
+      box-shadow: 0 6px 14px rgba(0,0,0,0.3);
+      transition: transform 0.3s;
+    }
+    .video-gallery video:hover {
+      transform: scale(1.03);
+    }
+
+    /* Footer nav */
+    footer {
+      background: #222;
+      text-align: center;
+      padding: 15px;
+      color: #aaa;
+      font-size: 0.9rem;
+    }
+
+    /* Animations */
+    @keyframes fadeIn {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+    @keyframes fadeInDown {
+      from {opacity: 0; transform: translateY(-30px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+    nav a {
+      text-decoration: none;
+      color: #ffd700;
+      font-weight: 600;
+      font-size: 1.2rem;
+      padding: 8px 16px;
+      border: 2px solid #ffd700;
+      border-radius: 6px;
+      transition: all 0.3s;
+    }
+    nav a:hover {
+      background: #ffd700;
+      color: #001f3f;
+    }
+
+  </style>
+</head>
+<body>
+  <header>rahsoa927</header>
+  
+  <nav>
+    <a href="https://www.youtube.com/@frostakat927" target="_blank">YouTube</a>
+    <a href="https://www.tiktok.com/@rahsoa927" target="_blank">TikTok</a>
+    <a href="https://www.instagram.com/rahsoa927/" target="_blank">Instagram</a>
+  </nav>
+
+  <section>
+    <h1>Pengenalan</h1>
+    <h2>rahsoa927 merupakan akun dari Malaysia</h2>
+    <h2>Konten utama: Blender</h2>
+    <img src="rahsoa2.png" alt="logo" width="300" height="150">
+  </section>
+
+  <section>
+    <h1>Contoh Video</h1>
+    <div class="video-gallery">
+      <video src="how0001-7240_000.mp4" controls></video>
+      <video src="hi_0000001-2147.mp4" controls></video>
+      <video src="bye_0000001-2329.mp4" controls></video>
+    </div>
+  </section>
+   <nav>
+    <a href="file:///C:/Users/User/Documents/html/tutorial.html">tutorial blender</a>
+  </nav>
+
+  <footer>
+    <a href="https://www.youtube.com/@frostakat927" target="_blank">YouTube</a> |
+    <a href="https://www.tiktok.com/@rahsoa927" target="_blank">TikTok</a> |
+    <a href="file:///C:/Users/User/Documents/html/ai.html" target="_blank">Feedback</a>
+    <p> @rahsoa927</p>
+  </footer>
+</body>
+</html>

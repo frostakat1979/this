@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8">
+  <title>tutorialhome</title>
+  <link rel="icon" type="image/png" href="rahsoa logo.png">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;900&display=swap" rel="stylesheet">
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-image: url('angkasa.png'); /* gambar background */
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      color: #fff;
+    }
+
+    header {
+      background-image: url('banner.png'); /* gambar banner */
+      height: 220px;
+      width: 100%;
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 2.8em;
+      font-weight: 900;
+      text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+      animation: fadeInDown 1.2s ease;
+    }
+
+    h1 {
+      margin: 30px 0;
+      text-align: center;
+      font-size: 2rem;
+      font-weight: 600;
+      animation: fadeIn 1.5s ease;
+    }
+
+    .link-container {
+      margin-top: 20px;
+      text-align: center;
+    }
+
+    .link-container a {
+      text-decoration: none;
+      color: #ffd700;
+      font-weight: 600;
+      font-size: 1.2rem;
+      padding: 10px 20px;
+      border: 2px solid #ffd700;
+      border-radius: 8px;
+      transition: all 0.3s;
+    }
+
+    .link-container a:hover {
+      background: #ffd700;
+      color: #001f3f;
+    }
+
+    /* Animations */
+    @keyframes fadeIn {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+    @keyframes fadeInDown {
+      from {opacity: 0; transform: translateY(-30px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+    footer {
+      margin-top: auto;
+      padding: 15px;
+      color: #aaa;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>Tutorial</header>
+  <div class="link-container">
+    <a href="file:///C:/Users/User/Documents/html/hi.html">kembali</a>
+  </div>
+
+  <h1>Blender Tutorial</h1>
+
+  <div class="link-container">
+    <a href="file:///C:/Users/User/Documents/html/face.html">Face Tutorial</a>
+  </div>
+
+  <footer>&copy; 2026 tutorialhome | rahsoa927</footer>
+</body>
+</html>
